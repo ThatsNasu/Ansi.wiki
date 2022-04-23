@@ -14,7 +14,7 @@ public class AnsiExamples {
 	}
 }
 ```
-and will look like this:
+and will result in this:
 
 ![coloring-with-predefined-color3b](https://user-images.githubusercontent.com/38265230/164896790-8eb84c52-6868-4315-bee5-f194d614a3c7.png)
 
