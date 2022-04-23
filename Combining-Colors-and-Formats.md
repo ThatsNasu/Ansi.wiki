@@ -45,7 +45,7 @@ public class AnsiExamples {
 }
 ```
 
-This code gives us the exact same output, but the more format options you use, the easier it is to read.
+This code gives us the exact same output, but the more format options you use, the easier it is to read. Like always you can combine and swap out `Color3b`, `Color4b` and `Color8b`.
 
 ---
 
