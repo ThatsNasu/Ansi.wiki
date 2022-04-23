@@ -30,7 +30,7 @@ public class AnsiExamples {
 }
 ```
 
-I know, thats a whole bunch of `System.out.prinln()`'s there, but do not forget that this is just an example which would result in:
+I know, thats a whole bunch of `System.out.println()`'s there, but do not forget that this is just an example which would result in:
 
 ![Setting-up-custom-Presets](https://user-images.githubusercontent.com/38265230/164911347-e7595d5b-90a1-4446-90f1-b9a1832ff05d.png)
 
