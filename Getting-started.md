@@ -33,5 +33,7 @@ into the `<dependencies>`section. You're set!
 
 ### For anything else
 please head over to [maven central](https://search.maven.org/artifact/dev.thatsnasu/Ansi) and pick the release you like to find the code you need.
+
 ---
+
 In the next chapter, we will cover how to [color text with predefined colors](https://github.com/thatsnasu/ansi/wiki/Coloring-with-predefined-Colors).
