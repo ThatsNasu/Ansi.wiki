@@ -1,4 +1,4 @@
-Like already stated in the coloring and formatting chapters, forgetting to `Color3b.RESET` / `Format.RESET` (both do the same), can relate in mixing up formats ans colorings. But we can use this to our advantage too! For example lets print some log messages with different formatting and coloring options:
+Like already stated in the coloring and formatting chapters, forgetting to `Color3b.RESET` / `Format.RESET` (both do the same), can relate in mixing up formats and colorings. But we can use this to our advantage too! For example lets print some log messages with different formatting and coloring options:
 
 ```java
 package dev.thatsnasu.ansi.examples;
