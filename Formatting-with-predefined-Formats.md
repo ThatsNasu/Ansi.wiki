@@ -14,7 +14,7 @@ public class AnsiExamples {
 	}
 }
 ```
-and will look like this:
+and the output will look like this:
 
 ![Formatting-with-predefined-Formats](https://user-images.githubusercontent.com/38265230/164896981-582cb150-cd58-4806-9d1e-3e476874f98d.png)
 
