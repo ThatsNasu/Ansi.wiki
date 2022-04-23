@@ -10,7 +10,7 @@ public class AnsiExamples {
 	
 	
 	public static void main(String[] args) {
-		System.out.println(Format.Italic+"Formatted Hello World!"+Format.RESET);
+		System.out.println(Format.ITALIC+"Formatted Hello World!"+Format.RESET);
 	}
 }
 ```
