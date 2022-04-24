@@ -34,6 +34,6 @@ I know, thats a whole bunch of `System.out.println()`'s there, but do not forget
 
 ![Setting-up-custom-Presets](https://user-images.githubusercontent.com/38265230/164911347-e7595d5b-90a1-4446-90f1-b9a1832ff05d.png)
 
-Keep in mind that you can always add, remove and overwrite colors and formatting options with the methods provided by the `Ansi` class.
+Keep in mind that you can always add, remove and overwrite colors and formatting options after instantiating the `Ansi` class with the methods provided.
 
 You made it! Thats all you need to know to use Ansi in your projects. If you want to dive in deeper, feel free to have a look at the documentation, or open an [issue](https://github.com/thatsnasu/ansi/issues). Have fun coding and using this library.
