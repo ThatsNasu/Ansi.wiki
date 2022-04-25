@@ -10,12 +10,12 @@ If you prefer to add your dependencies manually by adding the jar, you just have
 ### Gradle
 If you prefer Gradle, edit your build.gradle file (namely the dependencies section) by adding
 ```
-implementation 'dev.thatsnasu:Ansi:0.1.0'
+implementation 'dev.thatsnasu:Ansi:1.0.0'
 ```
 to it, so it looks similar to something like this:
 ```
 dependencies {
-    implementation 'dev.thatsnasu:Ansi:0.1.0'
+    implementation 'dev.thatsnasu:Ansi:1.0.0'
 }
 ```
 Done? You're all set!
@@ -26,7 +26,7 @@ If you prefer Maven, edit your pom.xml file by adding
 <dependency>
     <groupId>dev.thatsnasu</groupId>
     <artifactId>Ansi</artifactId>
-    <version>0.1.0</version>
+    <version>1.0.0</version>
 </dependency>
 ```
 into the `<dependencies>`section. You're set!
