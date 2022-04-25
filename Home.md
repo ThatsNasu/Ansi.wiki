@@ -16,4 +16,4 @@ Formatting Text in Console Applications? Coloring them? Using different Formats 
  - full control
  - a lot of possibilities
 
-Keep in mind that this library is still in an early stage, so if you encounter any problems or found a bug, please reach out to me usint the [Issues](https://github.com/thatsnasu/ansi/issues), so i can sort it out.
+Keep in mind that this library is still in an early stage, so if you encounter any problems or found a bug, please reach out to me using the [Issues](https://github.com/thatsnasu/ansi/issues), so i can sort it out.
