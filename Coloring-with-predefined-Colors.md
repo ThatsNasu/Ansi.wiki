@@ -20,6 +20,8 @@ and will result in this:
 
 Thats it. Of course you can swap out the `Color3b` with `Color4b` or even `Color8b` which after all provide more predefined colors. But the overall process stays the same. I call `Color3b.RESET` in this example, even though there is nothing more that gets printed for good manner, since the ANSI Escape Sequences set Formatting and Coloring for everything that follows after. So if you find yourself wondering why some Formats or Colors get mixed up, take a second look, its probably a missing `Color3b.RESET`somewhere.
 
+If you want to find out more about the predefined colors, feel free to take a look at the documentation. All predefined colors are listed with their name, rgb value and hexadecimal value.
+
 ---
 
 In the next chapter we will cover [how to format with predefined formats](https://github.com/thatsnasu/ansi/wiki/Formatting-with-predefined-Formats).
