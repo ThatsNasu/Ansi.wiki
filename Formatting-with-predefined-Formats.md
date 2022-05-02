@@ -20,6 +20,8 @@ and the output will look like this:
 
 Thats it. I call `Format.RESET` in this example - even though there is nothing more that gets printed - for good manner, since the ANSI Escape Sequences set Formatting and Coloring for everything that follows after. So if you find yourself wondering why some Formats or Colors get mixed up, take a second look, its probably a missing `Format.RESET`somewhere.
 
+If you want to find out more about the predefined `Format`s, feel free to take a look at the documentation. All `Format`s are listet there, with a brief description which effect they will have.
+
 ---
 
 In the next chapter we will cover [how to combine colors and formats](https://github.com/thatsnasu/ansi/wiki/Combining-Colors-and-Formats).
