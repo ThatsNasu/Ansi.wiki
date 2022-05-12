@@ -29,7 +29,7 @@ If you prefer Maven, edit your pom.xml file by adding
     <version>1.1.0</version>
 </dependency>
 ```
-into the `<dependencies>`section. You're set!
+into the `<dependencies>` section. You're set!
 
 ### For anything else
 please head over to [maven central](https://search.maven.org/artifact/dev.thatsnasu/Ansi) and pick the release you like to find the code you need.
